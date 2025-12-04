@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+   display: flex;
+   gap: 10px;
+   width: 100vw;
+}
+img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-direction: column;
+    gap:20px;
+}
+.card{
+    width: 150px ;
+    height: auto;
+    padding: 5px;
+    
+    flex-direction: column;
+    gap: 20px;
+}
+p{  
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    background-color:rgb(50, 97, 159) ;
+    width: auto;
+    height: auto;
+    border:1px solid rgb(185, 188, 192);
+    font-size: 30px;
+    background:linear-gradient(black,#eee);
+    background-clip: text ;
+    -webkit-text-fill-color: transparent;
+}
